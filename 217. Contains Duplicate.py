@@ -1,5 +1,3 @@
-# Time complexity: O(n)
-
 class Solution:
     def containsDuplicate(self, nums: List[int]) -> bool:
         duplicate_element = set()
